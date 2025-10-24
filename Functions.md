@@ -15,4 +15,4 @@ The plugin adds a fun / prank command `/irl`. People using it will be banned a r
 # Enhanced enchanting / Custom enchantments
 
 This function is effectively a plugin re-write and enhancement of the [Powered Enchanting Datapack](https://cmd-golem.com/packs/powered_enchanting/download.html) by [CMD-Golem](https://cmd-golem.com/). It was re-written due to customization wishes and faster version upgrades, as the datapack wasn't updated in a longer time and, at the time of writing, isn't compatible with the newer Minecraft versions anymore.  
-Please visit the dedicated wiki page of the enchantment for a how-to, as it is too complex for this site.
+Please visit the [dedicated wiki page](https://github.com/FGBxRamel/TesserTools/wiki/Enhanced-Enchanting) of the enchantment for a how-to, as it is too complex for this site.
